@@ -157,7 +157,8 @@ These controls directly modify your inverter's operational settings. Only change
   - **Description**: Set the discharge power as a percentage (0-100%)
 - **Discharge stop SOC**
   - **Description**: Set the state of charge percentage at which discharging should stop (0-100%)
-
+- **PV discharge power limit**
+  - **Description**: Set the PV power limit as a percentage (0-100%)
 ### Switches
 
 - **AC charge**
